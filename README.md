@@ -1,10 +1,25 @@
-- 👋 Hi, I’m @amitsingh
-- 👀 I’m interested in database, ETL Tools, Java, Python
-- 🌱 I’m currently learning ETL Tools specific in SSIS, ContrOL-M
-- 💞️ I’m looking to collaborate on Project Related to Databse and ETL Tools
-- 📫 you can reach out to me on amit40629@gmail.com
+# Hi, I’m Amit Singh 👋
 
-<!---
-amitsingh4183/amitsingh4183 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+### Data Engineering · ETL · Analytics
+
+I’m interested in building reliable data workflows and turning complex information into useful insights. My projects and learning span databases, ETL, programming, geospatial analysis, data compression, and Android development.
+
+### Focus areas
+
+- **Data:** databases, SQL, ETL, SSIS, Control-M, and dbt fundamentals
+- **Programming:** Python, Java, C, and Kotlin
+- **Android:** Jetpack Compose
+
+### Featured projects
+
+- **[AmitDeskHub](https://github.com/amitsingh4183/AmitDeskHub)** — An Android desk dashboard for the Galaxy Tab S6 Lite, built with Kotlin and Jetpack Compose.
+- **[Forest Fire Prediction with Geospatial Image Analysis](https://github.com/amitsingh4183/Predicting-Forest-fire-Based-On-Geospatial-Image-Analysis)** — A project exploring forest-fire hotspot prediction with spatial imagery and environmental measurements.
+- **[Lempel–Ziv–Welch Data Compression](https://github.com/amitsingh4183/lempel-ziv-welch-data-compression-Project)** — A C implementation accompanied by a project report and presentation on the LZW compression technique.
+
+### Currently learning
+
+SSIS, Control-M, and dbt fundamentals.
+
+### Get in touch
+
+[Email me](mailto:amit40629@gmail.com) · [GitHub](https://github.com/amitsingh4183)
